@@ -7,10 +7,11 @@ a 3x3 grid of story cards with drawn pictograms, an "ALSO TODAY" wire
 list, and a markets ticker. Pillow only. Writes entry.png (1024x1024).
 """
 import math
+import os
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1024, 1024
-OUT = "entry.png"
+OUT = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "."), "entry.png")
 
 # palette
 NAVY = (13, 27, 48)        # deep night blue
